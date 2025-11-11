@@ -7,7 +7,7 @@ package org.example.manejodecookies;
  * Obtiene los productos desde el servicio ProductoServicios y los muestra en una tabla.
  *
  * Autores: Erick Sanguña, Ian Morales, Jesus Viera
- * Fecha: 06/11/2025
+ * Fecha: 10/11/2025
  */
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;

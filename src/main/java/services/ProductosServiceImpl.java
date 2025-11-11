@@ -7,7 +7,7 @@ package services;
  * un listado de productos de ejemplo.
  *
  * Autores: Erick Sanguña, Ian Morales, Jesus Viera
- * Fecha: 06/11/2025
+ * Fecha: 10/11/2025
  */
 import models.Producto;
 import java.util.Arrays;
